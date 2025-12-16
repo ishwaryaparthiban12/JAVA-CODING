@@ -1,0 +1,6 @@
+ Hello Ishwarya! Welcome to VS Code to Create More Projects
+ CORE JAVA
+ Introduction
+ Variable date type operator
+ control statement
+ 
