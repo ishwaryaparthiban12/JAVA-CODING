@@ -1,0 +1,18 @@
+LinkedList - LinkedList is a doubly linked list implematation of the list and deque 
+interface in java 
+1. Stores Elements as nodes (data + links)
+2. Allow Duplicate values
+3. Allow null values
+4. Maintains insertion order 
+5. Faster insertion & deletion than ArrayList
+6. Slower Random access than ArrayList
+ 
+import java.util.LinkedList->package
+ 
+Structure - Doubly Linked list
+Access Speed - Slower
+Insert / Delete - Faster
+Duplicates - Allowed
+Null Values - Allowed
+ 
+ 

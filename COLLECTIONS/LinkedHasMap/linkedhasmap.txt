@@ -1,0 +1,15 @@
+LinkedHashMap->is a Map implematation that sortes data in key - value pairs and 
+Maintains insertion order (or access order)
+ 
+it is part of the Java Collection Framework.
+ 
+1. Sortes data as Key -> Value 
+2. Keys must be unique 
+3. Values can be duplicated 
+4. Allows One Null Key 
+5. Allows multiple Null Values 
+6. Maintains insertion order 
+7. Fasted than TreeMap, Slightly slower tha HashMap
+ 
+import java.util.LinkedHashMap->package
+ 
