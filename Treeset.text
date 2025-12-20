@@ -1,0 +1,22 @@
+TreeSet - TreeSet is a class in Java used to store unique elements in sorted order
+ 
+its part of the set interface under the collection Framework
+ 
+1. Does Not Allow Duplicate Elements
+2. Does Not allow null (from Java 7 onwards)
+3. Stores Elements in ascending (sorted) order 
+4. Slower then HashSet but provides sorting
+ 
+import java.util.TreeSet->package
+ 
+set methods - add(), remove(), size(), contains(), isEmpty(), clear(), iterator()
+ 
+SortedSet / NavigableSet Methods - first(), last(), higher(), lower(), floor(), ceiling(),
+pollFirst(), pollLast(), tailSet(), subSet(), headSet(), descendingSet()
+ 
+Duplicates - Not Allowed 
+Null Values - Not Allowed 
+Order - Sorted 
+Data Structure  - Red Black Tree 
+Speed - Slower than HashSet
+ 
